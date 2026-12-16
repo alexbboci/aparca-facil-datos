@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-continente-bom-dia-macedo-de-cavaleiros",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9578785,
+          41.5390905
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0405",
+        "municipality": "Macedo de Cavaleiros",
+        "province": "Bragança",
+        "parishCode": "040520",
+        "parish": "Macedo de Cavaleiros",
+        "locality": "Macedo de Cavaleiros",
+        "name": "Estacionamento do Continente Bom Dia Macedo de Cavaleiros",
+        "street": "Rua Beato Bento de Castro",
+        "geometryRole": "car_park_location",
+        "facilityType": "Superfície",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": null,
+        "access": "customers",
+        "accessNotice": "Aparcamiento para clientes. La tienda publica un horario de 08:30–21:00. El operador confirma plazas para personas con movilidad condicionada y distingue las plazas para familias. La cantidad de plazas PMR está pendiente de confirmación.",
+        "sourceRecordId": "way/713372906",
+        "sourceName": "Continente (reservas y acceso de clientes). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://feed.continente.pt/lojas/continente-bom-dia-macedo-de-cavaleiros",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/713372906",
+        "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-bom-dia-macedo-de-cavaleiros",
+        "license": "ODbL-1.0 (geometría OSM). Freguesia y municipio de CAOP2025, DGT, CC BY 4.0. Hechos de acceso del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

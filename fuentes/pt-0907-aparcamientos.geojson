@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-continente-modelo-guarda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.2646894,
+          40.5467715
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0907",
+        "municipality": "Guarda",
+        "province": "Guarda",
+        "parishCode": "090758",
+        "parish": "Guarda",
+        "locality": "Guarda",
+        "name": "Estacionamento do Continente Modelo Guarda",
+        "street": "Rua do Ferrinho",
+        "geometryRole": "car_park_location",
+        "facilityType": "Superfície",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": false,
+        "access": "customers",
+        "accessNotice": "Aparcamiento para clientes. La tienda publica un horario de 08:00–22:00. El operador confirma plazas para personas con movilidad condicionada y distingue las plazas para familias. La cantidad de plazas PMR está pendiente de confirmación.",
+        "sourceRecordId": "way/23230758",
+        "sourceName": "Continente (reservas y acceso de clientes). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://feed.continente.pt/lojas/continente-modelo-guarda",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/23230758",
+        "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-modelo-guarda",
+        "license": "ODbL-1.0 (geometría OSM). Freguesia y municipio de CAOP2025, DGT, CC BY 4.0. Hechos de acceso del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [{
+    "type": "Feature",
+    "id": "pt-mirandela-continente-modelo",
+    "geometry": {"type": "Point", "coordinates": [-7.1775275, 41.4749142]},
+    "properties": {
+      "countryCode": "PT",
+      "municipalityCode": "PT-0407",
+      "municipality": "Mirandela",
+      "province": "Bragança",
+      "parish": "Mirandela",
+      "locality": "Mirandela",
+      "name": "Estacionamento do Continente Modelo Mirandela",
+      "street": "Rua Força Aérea",
+      "facilityType": "Superfície",
+      "geometryRole": "car_park_location",
+      "reservedParkingAvailable": true,
+      "reservedCapacityInFacility": null,
+      "generalParkingFee": null,
+      "access": "customers",
+      "accessNotice": "Aparcamiento para clientes del supermercado. La tienda publica un horario de 08:00 a 22:00 todos los días. Hay dos zonas PMR cartografiadas, de capacidad desconocida. El operador también distingue plazas para familias.",
+      "sourceRecordId": "way/1482068129",
+      "sourceName": "Continente Modelo Mirandela (existencia y condiciones). © colaboradores de OpenStreetMap (geometría y zonas reservadas).",
+      "sourceUrl": "https://feed.continente.pt/lojas/continente-modelo-mirandela",
+      "sourceResourceUrl": "https://www.openstreetmap.org/way/1482068129",
+      "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-modelo-mirandela",
+      "mappedReservedAreaIds": ["way/1482068135", "way/1482068136"],
+      "sourceUpdated": "2026-02-22",
+      "license": "ODbL-1.0 (geometría). Datos administrativos CAOP2025, DGT, CC BY 4.0. Hechos de acceso según la ficha oficial del operador.",
+      "licenseUrl": "https://www.openstreetmap.org/copyright",
+      "reviewedOn": "2026-12-16"
+    }
+  }]
+}

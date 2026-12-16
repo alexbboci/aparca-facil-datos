@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-continente-modelo-braganca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.7879167,
+          41.8034472
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0402",
+        "municipality": "Bragança",
+        "province": "Bragança",
+        "parishCode": "040209",
+        "parish": "Castro de Avelãs",
+        "locality": "Bragança",
+        "name": "Estacionamento do Continente Modelo Bragança",
+        "street": "Avenida Abade de Baçal 68",
+        "geometryRole": "car_park_location",
+        "facilityType": "Superfície",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": null,
+        "access": "customers",
+        "accessNotice": "Aparcamiento para clientes. La tienda publica un horario de 08:00–22:00. El operador confirma plazas para personas con movilidad condicionada y distingue las plazas para familias. La cantidad de plazas PMR está pendiente de confirmación.",
+        "sourceRecordId": "way/1315917630",
+        "sourceName": "Continente (reservas y acceso de clientes). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://feed.continente.pt/lojas/continente-modelo-braganca",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/1315917630",
+        "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-modelo-braganca",
+        "license": "ODbL-1.0 (geometría OSM). Freguesia y municipio de CAOP2025, DGT, CC BY 4.0. Hechos de acceso del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

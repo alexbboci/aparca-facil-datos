@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-continente-bom-dia-canhoso",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4833526,
+          40.2943025
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0503",
+        "municipality": "Covilhã",
+        "province": "Castelo Branco",
+        "parishCode": "050335",
+        "parish": "União das freguesias de Covilhã e Canhoso",
+        "locality": "Canhoso",
+        "name": "Estacionamento do Continente Bom Dia Canhoso",
+        "street": "Rua Humberto Delgado 2B",
+        "geometryRole": "car_park_location",
+        "facilityType": "Superfície",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": null,
+        "access": "customers",
+        "accessNotice": "Aparcamiento para clientes. La tienda publica un horario de 08:00–21:00. El operador confirma plazas para personas con movilidad condicionada y distingue las plazas para familias. La cantidad de plazas PMR está pendiente de confirmación.",
+        "sourceRecordId": "way/1309907152",
+        "sourceName": "Continente (reservas y acceso de clientes). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://feed.continente.pt/lojas/continente-bom-dia-canhoso",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/1309907152",
+        "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-bom-dia-canhoso",
+        "license": "ODbL-1.0 (geometría OSM). Freguesia y municipio de CAOP2025, DGT, CC BY 4.0. Hechos de acceso del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

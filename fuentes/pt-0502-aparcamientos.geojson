@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-continente-modelo-castelo-branco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4960015,
+          39.8329782
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0502",
+        "municipality": "Castelo Branco",
+        "province": "Castelo Branco",
+        "parishCode": "050205",
+        "parish": "Castelo Branco",
+        "locality": "Castelo Branco",
+        "name": "Estacionamento do Continente Modelo Castelo Branco",
+        "street": "Avenida da Europa",
+        "geometryRole": "car_park_location",
+        "facilityType": "Superfície",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": false,
+        "access": "customers",
+        "accessNotice": "Aparcamiento para clientes. La tienda publica un horario de 08:00–22:00. El operador confirma plazas para personas con movilidad condicionada y distingue las plazas para familias. La cantidad de plazas PMR está pendiente de confirmación.",
+        "sourceRecordId": "way/1125707966",
+        "sourceName": "Continente (reservas y acceso de clientes). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://feed.continente.pt/lojas/continente-modelo-castelo-branco",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/1125707966",
+        "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-modelo-castelo-branco",
+        "license": "ODbL-1.0 (geometría OSM). Freguesia y municipio de CAOP2025, DGT, CC BY 4.0. Hechos de acceso del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-continente-bom-dia-castelo-branco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4878539,
+          39.817988
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0502",
+        "municipality": "Castelo Branco",
+        "province": "Castelo Branco",
+        "parishCode": "050205",
+        "parish": "Castelo Branco",
+        "locality": "Castelo Branco",
+        "name": "Estacionamento do Continente Bom Dia Castelo Branco",
+        "street": "Rua Adelino Semedo Barata",
+        "geometryRole": "car_park_location",
+        "facilityType": "Superfície",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": false,
+        "access": "customers",
+        "accessNotice": "Aparcamiento para clientes. La tienda publica un horario de 08:00–21:00. El operador confirma plazas para personas con movilidad condicionada y distingue las plazas para familias. La cantidad de plazas PMR está pendiente de confirmación.",
+        "sourceRecordId": "way/1076850354",
+        "sourceName": "Continente (reservas y acceso de clientes). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://feed.continente.pt/lojas/continente-bom-dia-castelo-branco",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/1076850354",
+        "publicAccessSourceUrl": "https://feed.continente.pt/lojas/continente-bom-dia-castelo-branco",
+        "license": "ODbL-1.0 (geometría OSM). Freguesia y municipio de CAOP2025, DGT, CC BY 4.0. Hechos de acceso del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

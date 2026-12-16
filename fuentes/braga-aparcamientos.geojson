@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-braga-forum-p1",
+      "geometry": {"type": "Point", "coordinates": [-8.4241032, 41.5409427]},
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0303",
+        "municipality": "Braga",
+        "province": "Braga",
+        "name": "P1 Parque Forum Braga",
+        "street": "Rua Monsenhor Airosa",
+        "facilityType": "Superfície",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 16,
+        "reservedParkingAvailable": true,
+        "generalParkingFee": false,
+        "access": "customers",
+        "accessNotice": "Para clientes y visitantes del Forum Braga. La apertura depende del calendario de eventos.",
+        "sourceName": "Forum Braga (capacidad y condiciones). © colaboradores de OpenStreetMap (geometría).",
+        "sourceUrl": "https://www.forumbraga.pt/Page/Index/313bd724-8032-11ea-8ea3-00ff7e645b02",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/591643569",
+        "publicAccessSourceUrl": "https://www.forumbraga.pt/Page/Index/313bd724-8032-11ea-8ea3-00ff7e645b02",
+        "license": "ODbL-1.0 (geometría). Hechos de aforo y acceso transcritos de la ficha del operador.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

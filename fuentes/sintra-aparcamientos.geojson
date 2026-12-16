@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-sintra-emes-parque-27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-9.388639, 38.797]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1111",
+        "municipality": "Sintra",
+        "province": "Lisboa",
+        "name": "Parque Rio do Porto",
+        "street": "Rua Guilherme Gomes Fernandes",
+        "geometryRole": "car_park_location",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": null,
+        "generalParkingFee": true,
+        "openingHours": "24/7",
+        "sourceName": "EMES — Empresa Municipal de Estacionamento de Sintra",
+        "sourceRecordId": "27",
+        "sourceUrl": "https://www.emes.pt/pages/535?poi_id=27",
+        "sourceResourceUrl": "https://www.emes.pt/pages/462?news_id=67",
+        "publicAccessSourceUrl": "https://www.emes.pt/pages/535?poi_id=27",
+        "crossCheckUrl": "https://www.emes.pt/pages/528?news_id=44",
+        "crossCheckUpdated": "2026-02-25",
+        "reviewedOn": "2026-12-16",
+        "license": "NOASSERTION"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-fundao-parque-do-fundao",
+      "geometry": {"type": "Point", "coordinates": [-7.5030134, 40.1380745]},
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-0504",
+        "municipality": "Fundão",
+        "province": "Castelo Branco",
+        "parishCode": "050434",
+        "parish": "União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo",
+        "locality": "Fundão",
+        "name": "Parque do Fundão",
+        "street": "Rua Conselheiro José Alves Monteiro",
+        "facilityType": "Subterrâneo",
+        "geometryRole": "car_park_location",
+        "reservedParkingAvailable": true,
+        "reservedCapacityInFacility": 2,
+        "generalParkingFee": true,
+        "access": "public",
+        "accessNotice": "Aparcamiento público de pago operado por Telpark. Horario cartografiado de 24 horas. Consulta al operador la tarifa aplicable a la tarjeta PMR.",
+        "sourceRecordId": "way/967944895",
+        "sourceName": "© colaboradores de OpenStreetMap (ubicación, capacidad). Telpark (acceso y referencia de movilidad reducida).",
+        "sourceUrl": "https://www.openstreetmap.org/way/967944895",
+        "sourceResourceUrl": "https://www.openstreetmap.org/way/967944895",
+        "publicAccessSourceUrl": "https://www.telpark.com/pt/cidades/fundao/parque-do-fundao/",
+        "crossCheckUrl": "https://www.telpark.com/pt/cidades/fundao/",
+        "sourceUpdated": "2026-05-16",
+        "license": "ODbL-1.0 (geometría y aforo de OpenStreetMap). Datos administrativos CAOP2025, DGT, CC BY 4.0.",
+        "licenseUrl": "https://www.openstreetmap.org/copyright",
+        "reviewedOn": "2026-12-16"
+      }
+    }
+  ]
+}

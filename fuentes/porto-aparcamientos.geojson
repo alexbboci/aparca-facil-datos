@@ -1,0 +1,243 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.60810692044518,
+          41.14279345861705
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Duque de Loulé",
+        "street": "Rua de Arnaldo Gama",
+        "facilityType": "Superfície",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 4,
+        "sourceRecordId": "03",
+        "sourceRecordGlobalId": "{95B6CC32-06A9-429D-834B-58361BCF0A56}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://portaldomunicipe.cm-porto.pt/-/parque-de-estacionamento-duque-de-loul%C3%A9",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.60956055250602,
+          41.15071139069859
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Trindade",
+        "street": "Rua de Fernandes Tomás",
+        "facilityType": "Estrutura",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 5,
+        "sourceRecordId": "04",
+        "sourceRecordGlobalId": "{29568743-CB5F-4407-A198-BBA31738634C}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://portaldomunicipe.cm-porto.pt/-/parque-de-estacionamento-da-trindade",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.615158530995902,
+          41.14101781527889
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Praça do Infante D. Henrique",
+        "street": "Rua do Infante D. Henrique",
+        "facilityType": "Estrutura",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 4,
+        "sourceRecordId": "07",
+        "sourceRecordGlobalId": "{779EC4A1-82E1-408A-99D9-3C147055F695}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://www.saba.pt/pt/estacionamento-porto/parque-de-estacionamento-saba-ribeira",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.617748125999697,
+          41.14458501275938
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Palácio da Justiça",
+        "street": "Rua do Dr. António de Sousa Macedo",
+        "facilityType": "Estrutura",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 4,
+        "sourceRecordId": "10",
+        "sourceRecordGlobalId": "{F834F9B6-DF82-4A1A-BEF3-D78A8E3CCB71}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://www.mobtporto.pt/storage/app/media/Parques/Regulamento%20Parque%20Estacionamento%20Pal%C3%A1cio%20Justi%C3%A7a%20STCPS.pdf",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.608971294909441,
+          41.147418508105616
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Praça D. João I",
+        "street": "Praça de D. João I",
+        "facilityType": "Estrutura",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 4,
+        "sourceRecordId": "13",
+        "sourceRecordGlobalId": "{0DE5B9E9-61A8-4E96-92B6-4E5FE489A5B6}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://www.telpark.com/pt/cidades/porto/parque-d-joao-i/",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.627331350630987,
+          41.155658644986744
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Adelino Amaro da Costa",
+        "street": "Rua de Júlio Dinis",
+        "facilityType": "Estrutura",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 4,
+        "sourceRecordId": "17",
+        "sourceRecordGlobalId": "{D7751CAA-E29B-4AED-8775-DFEDDA8DF54F}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://www.cm-porto.pt/files/uploads/cms/Listagem%20Concess%C3%B5es%2030.06.2024.pdf#page=1",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pt-porto-parque-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.618369782372191,
+          41.14122800936213
+        ]
+      },
+      "properties": {
+        "countryCode": "PT",
+        "municipalityCode": "PT-1312",
+        "municipality": "Porto",
+        "province": "Porto",
+        "name": "Alfândega",
+        "street": "Rua da Alfândega",
+        "facilityType": "Superfície",
+        "geometryRole": "car_park_location",
+        "reservedCapacityInFacility": 6,
+        "sourceRecordId": "01",
+        "sourceRecordGlobalId": "{832EE460-4E9C-4E63-96BB-84EEA81175B0}",
+        "sourceUrl": "https://dadosabertos.cm-porto.pt/pt_PT/dataset/parques-de-estacionamento-municipais",
+        "sourceResourceUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/7364670a-1fa0-4189-9729-5d314f8701f1/download/ext-parques-de-estacionamento-municipais-geojson.geojson",
+        "publicAccessSourceUrl": "https://portaldomunicipe.cm-porto.pt/-/parque-de-estacionamento-alf%C3%A2ndega",
+        "crossCheckUrl": "https://dadosabertos.cm-porto.pt/dataset/5ea79d81-9e19-11f1-84ed-6abdb6d5cf34/resource/0a80df53-72a4-475b-914d-bd664872e4f9/download/parques_municipais.xml",
+        "crossCheckUpdated": "2026-12-11",
+        "generalParkingFee": true,
+        "sourceName": "Município do Porto · DMM / DM Planeamento da Mobilidade",
+        "sourceUpdated": "2026-11-11",
+        "reviewedOn": "2026-12-16",
+        "license": "CC0-1.0"
+      }
+    }
+  ]
+}

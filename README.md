@@ -5,6 +5,13 @@ Ubicaciones de aparcamiento accesible. No indica disponibilidad en tiempo real. 
 ## Archivo
 `Aparca-Facil-datos-publicos.json` contiene la revisión completa. España reúne `parking.spots` y `vigo.spots`. Portugal se encuentra en `portugal.spots`. Una ubicación puede contener varias plazas (`capacity`). La capacidad desconocida se guarda como `null`. La fecha `publishedAt` corresponde a la publicación.
 
+## España y Portugal · 17 de diciembre de 2026
+
+**España tiene 33.705 ubicaciones y Portugal, 551.** Cuacos de Yuste recibe su primera ficha. En Águeda se incorporan cuatro reservas de uso general documentadas por el municipio. La capacidad de estas cuatro reservas queda sin determinar.
+
+- **Cuacos de Yuste (Cáceres).** Una plaza para visitantes en el exterior del edificio de acceso al monasterio. El pavimento es de canto rodado y una rampa conduce al portón. Mi Sitio situó el marcador sobre la ortofoto PNOA, Sistema Cartográfico Nacional, CC BY 4.0 scne.es, con el plano de Patrimonio Nacional. [Plano del acceso, p. 19](https://www.patrimonionacional.es/sites/default/files/2020-04/folleto_monasterio_san_jeronimo_de_yuste._caceres.pdf#page=19) · [Condiciones de visita](https://tickets.patrimonionacional.es/es/tickets/monasterio-yuste)
+- **Águeda (Aveiro).** Los marcadores corresponden a las señales de cuatro reservas para titulares de tarjeta que el diagnóstico municipal identifica como P14, P16, P25 y P26. La inspección de 2021 clasificó como no reglamentaria la reserva próxima a la Rua 5 de Outubro (P26). Coordenadas de © colaboradores de OpenStreetMap, ODbL 1.0. [Inspección municipal, p. 64](https://www.cm-agueda.pt/cmagueda/uploads/document/file/6531/ppa_agueda_fasei.pdf#page=64) · [Señal de la reserva P26](https://www.openstreetmap.org/node/4470076548) · [Licencia de OpenStreetMap](https://www.openstreetmap.org/copyright)
+
 ## España y Portugal · 16 de diciembre de 2026
 
 **España tiene 33.704 ubicaciones y Portugal, 547.** Esta edición incorpora 13 plazas en cinco emplazamientos españoles. Allariz, Madroñal, Palacios de Sanabria y Roda de Berà reciben sus primeras fichas.
